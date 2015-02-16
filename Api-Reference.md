@@ -5,7 +5,7 @@ Everything in [ ] is encrypted. Everything in ( ) not.
 ## Login/Logout/Register
 
 To access the API, you have to login:  
-    /api/login/?email=[email]&pwd=[password]
+     /api/login/?email=[email]&pwd=[password]
 
 Register:  
     /api/register/?email=[email]&pwd=[password]
